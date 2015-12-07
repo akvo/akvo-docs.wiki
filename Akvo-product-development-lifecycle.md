@@ -1,4 +1,6 @@
-# Akvo product development lifecycle
+The Akvo product development lifecycle describes the full lifecycle of product development. It has two variants: software only, and hardware & software. 
+
+Note: This is a work in progress.
 
 ## Concept
 ### Concept development
