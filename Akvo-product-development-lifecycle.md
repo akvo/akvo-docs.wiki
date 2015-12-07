@@ -63,15 +63,14 @@ Go-no-go: Before going to the product strategy stage the market assessment has t
 
 The product strategy essentially outlines the business case, supported by a plan on how practically you are going to execute the work needed to get a product to the market. The business case in particular is a more detailed description of cost and revenue projections done earlier.
 
-* Business case
+* Business case - this assembles the work up to now into a coherent business case, adding the below components
 * Marketing strategy
 * Sales strategy
 * 3rd party strategy
 * Engineering strategy
-* Cash flow projections
-* Risk assessment
+* Cash flow projections - ask for the standard Akvo budgeting template spreadsheet
+* Risk assessment - ask for the standard Akvo risk template spreadsheet
 
-Go to the full [product strategy document]()
 
 ## Product building
 * Product definition
