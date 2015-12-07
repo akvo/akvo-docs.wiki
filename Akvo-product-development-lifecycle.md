@@ -17,7 +17,7 @@ Note: This is a work in progress.
 
 
 # Concept
-The before working on a concept an agreement with the Akvo board of directors is made. 
+Before working on a concept an agreement with the Akvo board of directors is made. 
 
 ### Concept development
 Generally a concept document should not be more than five to ten pages and contain the following components. The concept document should take no more than 40 hours to prepare and should be delivered in the shape of a document and a presentation consisting of [the standard pitch deck](https://github.com/akvo/akvo-docs/wiki/Akvo-concept-pitch-deck). 
@@ -43,14 +43,20 @@ The draft cost & income model is a relatively basic calculation on estimates for
 What is it we need to achieve to define success?
 
 # Market assessment
-### Market size
-### Growth projection
-### Establish value chain, economics, engineering, distribution & services
-### Economic impact
-### Competitive analysis
-### Competence analysis
-### Product & technology assessment
-### Regulatory environment
+Go-no-go: Before going to the market assessment stage the concept has to be approved by the Akvo board of directors. 
+
+Market assessment is a detailed and objective (as objective as you can) evaluation of the potential of a new product, new business idea or new investment. It is a comprehensive analysis of environment forces, market trends, entry barriers, competition, risks, opportunities and the company’s resources and constraints.
+
+* Market size
+* Growth projection
+* Establish value chain, economics, engineering, distribution & services
+* Economic impact
+* Competitive analysis
+* Competence analysis
+* Product & technology assessment
+* Regulatory environment
+
+Go to the full market assessment document.
 
 ## Product strategy
 ### Business case
