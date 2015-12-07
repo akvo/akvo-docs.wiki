@@ -58,7 +58,7 @@ Market assessment is a detailed and objective (as objective as you can) evaluati
 
 Go to the full [market assessment document](https://github.com/akvo/akvo-docs/wiki/Akvo-market-assessment).
 
-## Product strategy
+# Product strategy
 Go-no-go: Before going to the product strategy stage the market assessment has to be approved by the Akvo board of directors. 
 
 The product strategy essentially outlines the business case, supported by a plan on how practically you are going to execute the work needed to get a product to the market. The business case in particular is a more detailed description of cost and revenue projections done earlier.
@@ -72,7 +72,7 @@ The product strategy essentially outlines the business case, supported by a plan
 * Risk assessment - ask for the standard Akvo risk template spreadsheet
 
 
-## Product building
+# Product building
 * Product definition
 * Product design
 * Product engineering
@@ -80,14 +80,14 @@ The product strategy essentially outlines the business case, supported by a plan
 * Upgrades
 * Maintenance
 
-## Marketing
+# Marketing
 * Marketing planning
 * Customer analysis
 * 3rd party engagement
 * Product launches
 * Operational marketing
 
-## Sales
+# Sales
 * Sales planning
 * Channel preparation
 * Account management
@@ -95,7 +95,7 @@ The product strategy essentially outlines the business case, supported by a plan
 * Upsale
 * 3rd party relations
 
-## Aftersales
+# Aftersales
 * Service planning and preparation
 * Professional service delivery 
 * Software as a Service delivery
