@@ -2,7 +2,7 @@
 * [Concept](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#concept)
 * [Market assessment](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#market-assessment)
 * [Product strategy](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#product-strategy)
-* [Product building](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#product-building}
+* [Product building](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#product-building)
 * [Marketing](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#marketing)
 * [Sales](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#sales)
 * [Aftersales](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#aftersales)
