@@ -1,4 +1,14 @@
-![Akvo product development lifecycle](https://github.com/akvo/akvo-docs/blob/gh-pages/images/Product_development_lifecycle_v1.png)
+# Table of contents
+* [Concept](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#concept)
+* [Market assessment](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#market-assessment)
+* [Product strategy](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#product-strategy)
+* [Product building](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#product-building}
+* [Marketing](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#marketing)
+* [Sales](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#sales)
+* [Aftersales](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#aftersales)
+
+
+[Akvo product development lifecycle](https://github.com/akvo/akvo-docs/blob/gh-pages/images/Product_development_lifecycle_v1.png)
 
 The Akvo product development lifecycle describes the full lifecycle of product development. It has two variants: software only, and hardware & software. 
 
