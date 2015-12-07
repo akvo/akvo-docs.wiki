@@ -59,40 +59,46 @@ Market assessment is a detailed and objective (as objective as you can) evaluati
 Go to the full [market assessment document](https://github.com/akvo/akvo-docs/wiki/Akvo-market-assessment).
 
 ## Product strategy
-### Business case
-### Marketing strategy
-### Sales strategy
-### 3rd party strategy
-### Engineering strategy
-### Cash flow projections
-### Risk assessment
+Go-no-go: Before going to the product strategy stage the market assessment has to be approved by the Akvo board of directors. 
+
+The product strategy essentially outlines the business case, supported by a plan on how practically you are going to execute the work needed to get a product to the market. The business case in particular is a more detailed description of cost and revenue projections done earlier.
+
+* Business case
+* Marketing strategy
+* Sales strategy
+* 3rd party strategy
+* Engineering strategy
+* Cash flow projections
+* Risk assessment
+
+Go to the full [product strategy document]()
 
 ## Product building
-### Product definition
-### Product design
-### Product engineering
-### Product operations environment
-### Upgrades
-### Maintenance
+* Product definition
+* Product design
+* Product engineering
+* Product operations environment
+* Upgrades
+* Maintenance
 
 ## Marketing
-### Marketing planning
-### Customer analysis
-### 3rd party engagement
-### Product launches
-### Operational marketing
+* Marketing planning
+* Customer analysis
+* 3rd party engagement
+* Product launches
+* Operational marketing
 
 ## Sales
-### Sales planning
-### Channel preparation
-### Account management
-### Sales operations
-### Upsale
-### 3rd party relations
+* Sales planning
+* Channel preparation
+* Account management
+* Sales operations
+* Upsale
+* 3rd party relations
 
 ## Aftersales
-### Service planning and preparation
-### Professional service delivery 
-### Software as a Service delivery
-### Technical support
-### 3rd party engagement
+* Service planning and preparation
+* Professional service delivery 
+* Software as a Service delivery
+* Technical support
+* 3rd party engagement
