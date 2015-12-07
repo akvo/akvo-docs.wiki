@@ -10,10 +10,27 @@ Note: This is a work in progress.
 The before working on a concept an agreement with the Akvo board of directors is made. 
 
 ### Concept development
-### Alignment with corporate strategy
+Generally a concept document should not be more than five to ten pages and contain the following components. The concept document should take no more than 40 hours to prepare and should be delivered in the shape of a document and a presentation consisting of the standard pitch deck. 
+
+### Alignment with Akvo strategy
+This sections makes sure that the concept aligns with the Akvo strategy. If it extends the strategy then it explains well why and how it does this. 
+
 ### Feasibility study
+The feasibility study needs to answer the following questions:
+* Is there a demand for this new product?
+* Who else is producing similar products?
+* Can we effectively reach the customers for the new product?
+* What is my target market for the product and who are the decision-makers in the sales cycle?
+* What is needed to make the product?
+* What is the cost of making the product?
+* What is the likely profit of making the product?
+* What investments are needed to reach breakeven?
+
 ### Draft cost & income model
+The draft cost & income model is a relatively basic calculation on estimates for investment needed and then running costs and estimate income.
+
 ### Define success
+What is it we need to achieve to define success?
 
 ## Market assessment
 ### Market size
