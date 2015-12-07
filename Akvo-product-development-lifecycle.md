@@ -1,4 +1,4 @@
-# Table of contents
+## Table of contents
 * [Concept](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#concept)
 * [Market assessment](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#market-assessment)
 * [Product strategy](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle#product-strategy)
@@ -16,7 +16,7 @@ Note: This is a work in progress.
 
 
 
-## Concept
+# Concept
 The before working on a concept an agreement with the Akvo board of directors is made. 
 
 ### Concept development
@@ -42,7 +42,7 @@ The draft cost & income model is a relatively basic calculation on estimates for
 ### Define success
 What is it we need to achieve to define success?
 
-## Market assessment
+# Market assessment
 ### Market size
 ### Growth projection
 ### Establish value chain, economics, engineering, distribution & services
