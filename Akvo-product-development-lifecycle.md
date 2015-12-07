@@ -56,7 +56,7 @@ Market assessment is a detailed and objective (as objective as you can) evaluati
 * Product & technology assessment
 * Regulatory environment
 
-Go to the full market assessment document.
+Go to the full [market assessment document](https://github.com/akvo/akvo-docs/wiki/Akvo-market-assessment).
 
 ## Product strategy
 ### Business case
