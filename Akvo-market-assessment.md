@@ -1,6 +1,32 @@
 Market assessment is a detailed and objective evaluation of the potential of a new product, new business idea or new investment. It is a comprehensive analysis of environment forces, market trends, entry barriers, competition, risks, opportunities and Akvo's resources and constraints. 
 
-## SWOT analysis <https://en.wikipedia.org/wiki/SWOT_analysis>
+## Industry description and outlook
+
+Discuss the industry in general and where it is going. Are there major factors which influence our entry into this new market? Include metrics in the quantitative analysis below.
+
+## Target market
+
+Not everyone is part of your target market. The better you define the target market the more likely you are able to create something they will want to buy. 
+
+* Define who will buy and why?
+* Define the bottom up estimate of the market you will sell to.
+
+## Regulations 
+
+Are there any specific governmental regulations or restrictions on your market? If so, you’ll need to bring them up here and discuss how you’re going to comply with them. You will also need to address the cost of compliance. 
+
+## Key player analysis
+
+* Akvo, the organisation - understand our knowledge, business acumen and expertise. Consider entering markets which we have knowledge of.
+* Suppliers - how do suppliers factor into our ability to develop and break into a new market.
+* Intermediaries - how do intermediaries, such as MOU partners, resellers help us promote, distribute and sell our products. 
+* Partners/customers - analyse the type of market we are going to sell in (e.g. consumer, business, government etc.)
+* Competitors - analyse the strength and weakness of potential competitors relative to Akvo.
+* Influensors - are there key influensors we need to work with and how we do that.
+
+## SWOT analysis 
+
+<https://en.wikipedia.org/wiki/SWOT_analysis>
 
 * internal factors – the strengths and weaknesses internal to the organisation
 * external factors – the opportunities and threats presented by the environment external to the organization
