@@ -20,7 +20,7 @@ Note: This is a work in progress.
 The before working on a concept an agreement with the Akvo board of directors is made. 
 
 ### Concept development
-Generally a concept document should not be more than five to ten pages and contain the following components. The concept document should take no more than 40 hours to prepare and should be delivered in the shape of a document and a presentation consisting of the standard pitch deck. 
+Generally a concept document should not be more than five to ten pages and contain the following components. The concept document should take no more than 40 hours to prepare and should be delivered in the shape of a document and a presentation consisting of [the standard pitch deck](https://github.com/akvo/akvo-docs/wiki/Akvo-concept-pitch-deck). 
 
 ### Alignment with Akvo strategy
 This sections makes sure that the concept aligns with the Akvo strategy. If it extends the strategy then it explains well why and how it does this. 
