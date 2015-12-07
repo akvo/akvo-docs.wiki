@@ -10,7 +10,7 @@
 
 ![Akvo product development lifecycle](https://github.com/akvo/akvo-docs/blob/gh-pages/images/Product_development_lifecycle_v1.png)
 
-The Akvo product development lifecycle describes the full lifecycle of product development. It has two variants: software only, and hardware & software. 
+The Akvo product development lifecycle describes the full lifecycle of product development. It has two variants: software only, and [hardware and software](https://github.com/akvo/akvo-docs/wiki/Akvo-product-development-lifecycle-(hardware)). 
 
 Note: This is a work in progress.
 
