@@ -7,6 +7,8 @@ Note: This is a work in progress.
 
 
 ## Concept
+The before working on a concept an agreement with the Akvo board of directors is made. 
+
 ### Concept development
 ### Alignment with corporate strategy
 ### Feasibility study
