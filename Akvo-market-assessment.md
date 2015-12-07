@@ -17,12 +17,18 @@ Are there any specific governmental regulations or restrictions on your market? 
 
 ## Key player analysis
 
-* Akvo, the organisation - understand our knowledge, business acumen and expertise. Consider entering markets which we have knowledge of.
+* Akvo, the organisation - understand our knowledge, business acumen and expertise. Consider entering markets which we have knowledge of. Do we have all the competence needed to go into this market? If not, how do we acquire the competence?
 * Suppliers - how do suppliers factor into our ability to develop and break into a new market.
 * Intermediaries - how do intermediaries, such as MOU partners, resellers help us promote, distribute and sell our products. 
 * Partners/customers - analyse the type of market we are going to sell in (e.g. consumer, business, government etc.)
 * Competitors - analyse the strength and weakness of potential competitors relative to Akvo.
 * Influensors - are there key influensors we need to work with and how we do that.
+
+## Product & technology assessment
+
+* What are the minimum characteristics of the product which we need to achieve to be able to succeed in the market?
+* What is the state of the art in this technology space?
+* Do we have access to or ability to create the technology needed?
 
 ## SWOT analysis 
 
