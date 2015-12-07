@@ -40,7 +40,7 @@ The feasibility study needs to answer the following questions:
 The draft cost & income model is a relatively basic calculation on estimates for investment needed and then running costs and estimate income.
 
 ### Define success
-What is it we need to achieve to define success?
+What is it we need to achieve to be successful and what is succcess?
 
 # Market assessment
 Go-no-go: Before going to the market assessment stage the concept has to be approved by the Akvo board of directors. 
