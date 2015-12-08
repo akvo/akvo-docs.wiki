@@ -75,6 +75,7 @@ The product strategy essentially outlines the business case, supported by a plan
 * Cash flow projections - ask for the standard Akvo budgeting template spreadsheet
 * Risk assessment - ask for the standard Akvo risk template spreadsheet
 
+***
 
 # Product building
 * Product definition
