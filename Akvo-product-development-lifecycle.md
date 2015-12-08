@@ -42,6 +42,8 @@ The draft cost & income model is a relatively basic calculation on estimates for
 ### Define success
 What is it we need to achieve to be successful and what is success?
 
+***
+
 # Market assessment
 Go-no-go: Before going to the market assessment stage the concept has to be approved by the Akvo board of directors. 
 
@@ -57,6 +59,8 @@ Market assessment is a detailed and objective (as objective as you can) evaluati
 * Regulatory environment
 
 Go to the full [market assessment document](https://github.com/akvo/akvo-docs/wiki/Akvo-market-assessment).
+
+***
 
 # Product strategy
 Go-no-go: Before going to the product strategy stage the market assessment has to be approved by the Akvo board of directors. 
@@ -87,12 +91,16 @@ User stories for a product are generally create in a Google document and then th
 ## Product design
 Once there is a product definition in place we start the [product design process](https://github.com/akvo/akvo-product-design). All product design is kept in the [product-design repository](https://github.com/akvo/akvo-product-design) on Github.
 
+***
+
 # Marketing
 * Marketing planning
 * Customer analysis
 * 3rd party engagement
 * Product launches
 * Operational marketing
+
+***
 
 # Sales
 * Sales planning
@@ -101,6 +109,8 @@ Once there is a product definition in place we start the [product design process
 * Sales operations
 * Upsale
 * 3rd party relations
+
+***
 
 # Aftersales
 * Service planning and preparation
