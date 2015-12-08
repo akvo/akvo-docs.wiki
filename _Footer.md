@@ -1,1 +1,1 @@
-Test of footer
+[Akvo.org](http://akvo.org) | [Product roadmap](https://trello.com/b/3GEROsfG/akvo-products-roadmap) | [Help & support](http://akvo.org/help/) | [Contact Akvo](http://akvo.org/contact-info/) | [Akvo service status](http://akvo.statuspage.io)
