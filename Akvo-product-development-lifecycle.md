@@ -80,19 +80,28 @@ The product strategy essentially outlines the business case, supported by a plan
 ***
 
 # Product building
-* Product definition
-* Product design
+* Product & professional services definition
+* Product & professional services design
 * Product engineering
+* Professional services preparation and documentation
 * Product operations environment
-* Upgrades
-* Maintenance
+* System upgrades
+* System maintenance
 
 ## Product definition
 When doing the product definition we take the product concept and create user stories, personas for it.
 User stories for a product are generally create in a Google document and then the result is kept in a subdirectory of the [product-design repository](https://github.com/akvo/akvo-product-design).
 
+We also define the type of professional services which we want to deliver alongside the SaaS product. XXX Need to decide where to host that content.
+
 ## Product design
 Once there is a product definition in place we start the [product design process](https://github.com/akvo/akvo-product-design). All product design is kept in the [product-design repository](https://github.com/akvo/akvo-product-design) on Github.
+
+We also design the professional services engagements. 
+
+## Professional services preparation and documentation
+
+We need to bring the consultants up to speed on the products, how they are used in the expected context and how they can be extended. We need to document best practices around for the use of the products. We need to create a training program and supporting documentation.
 
 ***
 
